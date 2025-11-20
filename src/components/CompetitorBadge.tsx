@@ -13,8 +13,6 @@ export const CompetitorBadge: React.FC<CompetitorBadgeProps> = ({
     place,
     ourPrice,
     price0,
-    price1,
-    price2,
     className = '',
 }) => {
     // Determine badge styling based on position

@@ -44,7 +44,7 @@ const AutoPricingSettings = () => {
     try {
       setSaving(accountId);
       setMessage(null);
-      const response = await api.put(`/kaspi-accounts/${accountId}/auto-pricing`, settings);
+      await api.put(`/kaspi-accounts/${accountId}/auto-pricing`, settings);
       
       // Update local state
       setAccounts(accounts.map(acc => 

@@ -37,7 +37,6 @@ export const CompetitorPricesModal: React.FC<CompetitorPricesModalProps> = ({
     merchant_name_2,
     merchant_name_3,
     place,
-    offers,
     pricesReceivedAt,
     onRefresh,
     isLoading = false,
